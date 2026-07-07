@@ -1,0 +1,58 @@
+.VodPlayerWrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background-color: #16181D;
+}
+
+.VodPlayerWrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.VodMetaRow {
+  display: flex;
+  gap: 16px;
+  color: #55585E;
+  font-size: 0.85rem;
+  margin-bottom: 24px;
+  text-transform: capitalize;
+}
+
+.TimestampHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.TimestampJumpButton {
+  background: none;
+  border: none;
+  color: #2452C6;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.TimestampJumpButton:hover {
+  text-decoration: underline;
+}
+
+.AddTimestampForm {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #ECEAE3;
+}
+
+.AddTimestampFormRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}

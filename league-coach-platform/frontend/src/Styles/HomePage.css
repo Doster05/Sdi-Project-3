@@ -1,0 +1,79 @@
+.HomePageHero {
+  text-align: center;
+  padding: 56px 24px 40px;
+  border-bottom: 1px solid #E4E1D6;
+}
+
+.HomePageTitle {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #16181D;
+  margin: 0 0 12px;
+}
+
+.HomePageSubtitle {
+  font-size: 1rem;
+  color: #55585E;
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.HomePageHeroActions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.HomePageMainContainer {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  padding: 48px 24px;
+}
+
+.HomePageCard {
+  border: 1px solid #E4E1D6;
+  border-radius: 12px;
+  padding: 28px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.HomePageCardTitle {
+  color: #16181D;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.HomePageDivider {
+  height: 1px;
+  background-color: #ECEAE3;
+  width: 100%;
+}
+
+.HomePageCardDesc {
+  color: #55585E;
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.HomePageCardHint {
+  font-size: 0.78rem;
+  color: #2452C6;
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .HomePageMainContainer {
+    grid-template-columns: 1fr;
+  }
+}

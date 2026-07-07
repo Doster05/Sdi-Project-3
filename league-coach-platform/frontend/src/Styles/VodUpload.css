@@ -1,0 +1,11 @@
+.VodUploadFormRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 560px) {
+  .VodUploadFormRow {
+    grid-template-columns: 1fr;
+  }
+}

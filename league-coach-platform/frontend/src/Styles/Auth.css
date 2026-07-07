@@ -1,0 +1,29 @@
+.AuthCard {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.AuthTitle {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #16181D;
+  margin: 0 0 24px;
+}
+
+.AuthSubmit {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.AuthSwitch {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #55585E;
+  margin-top: 20px;
+}
+
+.AuthSwitch span {
+  color: #2452C6;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -1,0 +1,48 @@
+nav {
+  background-color: #FFFFFF;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #E4E1D6;
+}
+
+.NavContainer {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.HomeRoute {
+  cursor: pointer;
+  color: #16181D;
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.NavLinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.NavLink {
+  cursor: pointer;
+  color: #55585E;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.NavLink:hover {
+  color: #2452C6;
+}
+
+.NavLogout {
+  color: #8A2E1E;
+}
+
+.NavLogout:hover {
+  color: #C4531D;
+}

@@ -1,0 +1,46 @@
+.StudentGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.StudentCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #E4E1D6;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+  cursor: pointer;
+}
+
+.StudentCard:hover {
+  border-color: #2452C6;
+}
+
+.StudentCardAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.StudentCardName {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #16181D;
+  margin: 0 0 2px;
+}
+
+.StudentCardSummoner {
+  font-size: 0.78rem;
+  color: #55585E;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .StudentGrid {
+    grid-template-columns: 1fr;
+  }
+}

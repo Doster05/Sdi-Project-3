@@ -1,0 +1,44 @@
+.ConversationPreview {
+  padding: 16px 0;
+  border-bottom: 1px solid #ECEAE3;
+  cursor: pointer;
+}
+
+.ConversationPreview:last-child {
+  border-bottom: none;
+}
+
+.ConversationPreviewHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.ConversationPreviewName {
+  font-weight: 700;
+  color: #16181D;
+  font-size: 0.95rem;
+}
+
+.ConversationPreviewRole {
+  font-size: 0.72rem;
+  color: #2452C6;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.ConversationPreviewLastMessage {
+  color: #55585E;
+  font-size: 0.85rem;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.NewConversationRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}

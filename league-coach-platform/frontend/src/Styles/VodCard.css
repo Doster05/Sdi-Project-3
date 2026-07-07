@@ -1,0 +1,38 @@
+.VodCard {
+  border: 1px solid #E4E1D6;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #FFFFFF;
+  transition: border-color 0.15s ease;
+}
+
+.VodCard:hover {
+  border-color: #2452C6;
+}
+
+.VodCardThumbnail {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  background-color: #E4E1D6;
+}
+
+.VodCardBody {
+  padding: 14px 16px;
+}
+
+.VodCardTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #16181D;
+  margin: 0 0 4px;
+}
+
+.VodCardMeta {
+  font-size: 0.8rem;
+  color: #55585E;
+  margin: 0;
+  text-transform: capitalize;
+}

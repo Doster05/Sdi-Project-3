@@ -1,0 +1,29 @@
+.LoadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+  gap: 12px;
+}
+
+.LoadingSpinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #E4E1D6;
+  border-top-color: #2452C6;
+  border-radius: 50%;
+  animation: LoadingSpin 0.8s linear infinite;
+}
+
+.LoadingText {
+  color: #55585E;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+@keyframes LoadingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}

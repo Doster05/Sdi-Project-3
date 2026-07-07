@@ -1,0 +1,187 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #EDEAE2;
+  color: #2B2E33;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.PageShell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.Card {
+  background-color: #FFFFFF;
+  border: 1px solid #E4E1D6;
+  border-radius: 14px;
+  padding: 32px;
+}
+
+.Eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2452C6;
+  margin: 0 0 8px;
+}
+
+.SectionTitle {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #16181D;
+  margin: 0 0 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #16181D;
+}
+
+.Tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.Tag--micro {
+  background-color: #1B2430;
+}
+
+.Tag--ganks {
+  background-color: #C4531D;
+}
+
+.Tag--macro {
+  background-color: #1F7A4D;
+}
+
+.Tag--mental {
+  background-color: #5B3A9E;
+}
+
+.Tag--itemization {
+  background-color: #9E3A6E;
+}
+
+.Tag--wave-management {
+  background-color: #2452C6;
+}
+
+.EntryRow {
+  padding: 18px 0;
+  border-bottom: 1px solid #ECEAE3;
+}
+
+.EntryRow:last-child {
+  border-bottom: none;
+}
+
+.EntryTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #16181D;
+  margin: 10px 0 6px;
+}
+
+.EntryDesc {
+  font-size: 0.9rem;
+  color: #55585E;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.PrimaryButton {
+  background-color: #16181D;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.PrimaryButton:hover {
+  background-color: #2452C6;
+}
+
+.PrimaryButton:disabled {
+  background-color: #A9ACB3;
+  cursor: not-allowed;
+}
+
+.SecondaryButton {
+  background-color: transparent;
+  color: #16181D;
+  border: 1px solid #D8D5CA;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.SecondaryButton:hover {
+  border-color: #16181D;
+}
+
+.FormField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.FormField label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #16181D;
+}
+
+.FormField input,
+.FormField select,
+.FormField textarea {
+  border: 1px solid #D8D5CA;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.92rem;
+  font-family: inherit;
+  color: #16181D;
+}
+
+.FormField input:focus,
+.FormField select:focus,
+.FormField textarea:focus {
+  outline: none;
+  border-color: #2452C6;
+}
+
+.ErrorBanner {
+  background-color: #FBE8E4;
+  border: 1px solid #E8A69A;
+  color: #8A2E1E;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 0.86rem;
+  margin-bottom: 16px;
+}
